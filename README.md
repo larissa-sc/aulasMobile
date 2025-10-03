@@ -1,2 +1,3 @@
-# aulasMobile
-Repositório destinado às atividades avaliativas das aulas de Mobile
+# Desenvolvimento-Mobile
+
+Atividades da disciplina de Desenvolvimento Mobile
